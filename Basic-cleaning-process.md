@@ -35,4 +35,4 @@ Smaller Dataset Easy to consume, improve performance
 
 ### 5. COMBINE
 ![alt](url)
-<img width="1185" height="845" alt="Basic cleaning process" src="https://github.com/user-attachments/assets/65e5df83-1247-4b07-a8d1-7616bead1889" />
+<img width="900" alt="Basic cleaning process" src="https://github.com/user-attachments/assets/65e5df83-1247-4b07-a8d1-7616bead1889" />
