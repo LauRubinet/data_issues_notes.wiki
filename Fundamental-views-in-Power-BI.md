@@ -6,7 +6,9 @@
 Nota: no se usó este código
 <img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" />
 ```
-<img width="900" alt="Informe gráfico" src="https://github.com/user-attachments/assets/95452e04-fcd5-4734-844e-06b0d36c0824" />
+<img width="900" alt="informe de una categoria" src="https://github.com/user-attachments/assets/95452e04-fcd5-4734-844e-06b0d36c0824" />
+<img width="900"  alt="Informe gráfico" src="https://github.com/user-attachments/assets/589cc899-7459-49e0-abef-713893bdd276" />
+
 
 ### Vista de tabla
 <img width="927" height="548" alt="image" src="https://github.com/user-attachments/assets/bef93203-db5b-4cae-bc07-cb3219d59b0e" />
