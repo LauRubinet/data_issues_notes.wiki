@@ -1,7 +1,9 @@
 ## Power BI
 ### Vista de informe
-<img src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" width="750" alt="Vista de informe en Power BI">
+<img src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" width="900" alt="Vista de informe en Power BI">
+
 ```
+Nota: no se usó este código
 <img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" />
 ```
 
