@@ -22,6 +22,10 @@ Smaller Dataset Easy to consume, improve performance
 6. Null, n/a, NaN regarding buisness and data type criteria.
 * Text: n/a (nothing available)
 * Numbers: Null, 0 (cero)
+ _ Para algunos conceptos hay que revisar el criterio del negocio _
+| n/a<br> (Not Applicable / Not Available) | null <br> "no value" or "nothing here" | Nan <br> (Not a Number) |
+| ------------- | ------------- | ------------- |
+
 ### 4. TRANSFORM DATA
 1. Split Columns
 2. Merge Columns
