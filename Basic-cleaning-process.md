@@ -3,6 +3,7 @@ Power Query, Power BI
 
 Procedure 
 ### 1. CONNECT
+
 With files .csv / API
 ---
 ### 2. FILTER
