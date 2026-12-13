@@ -1,6 +1,9 @@
 ## Power BI
 ### Vista de informe
+<img src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" width="750" alt="Vista de informe en Power BI">
+```
 <img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/e3b894d7-5f42-4ac8-80cc-0310cdc7bf44" />
+```
 
 ### Vista de tabla
 <img width="927" height="548" alt="image" src="https://github.com/user-attachments/assets/bef93203-db5b-4cae-bc07-cb3219d59b0e" />
