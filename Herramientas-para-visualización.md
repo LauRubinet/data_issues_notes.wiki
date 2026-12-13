@@ -28,6 +28,7 @@ sitio-web.com
 └── Contacto
 ```
 | Dentro de una tabla |
+| --- |
 ├── Inicio (/)
 ├── Nosotros
 │   ├── Equipo
@@ -39,3 +40,6 @@ sitio-web.com
 │   └── Categorías
 └── Contacto
 | :--- | :--- | :--- |
+
+---
+
