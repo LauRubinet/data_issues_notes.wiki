@@ -1,7 +1,7 @@
 # Bitácora Técnica: Power BI – Electronic Sales (2024–2026)
 
 * **Archivo fuente:** `powerbi/electronic_sales_24_26.pbix`
-* **Referencia metodológica:** Tutorial *Learn Power BI FAST – Full Beginner Crash Course* (`http://www.youtube.com/watch?v=WdCltDhmRLo`)
+* **Referencia metodológica:** ETL / Data Preparation, query folding / filtrado temprano (para mejorar el rendimiento antes de modelar).
 * **Propósito:** Documentar las decisiones de ingestión, modelado relacional, transformación (Power Query vs. DAX), diseño de reporte y resolución de problemas técnicos.
 
 ---
@@ -29,3 +29,10 @@ Para mantener una arquitectura limpia, se separaron las transformaciones estruct
 * **Tratamiento de valores nulos en `score`:** Creación de columna calculada `clean_score` en la tabla `customers` para reemplazar valores vacíos (`BLANK` / `null`) por `0` y evitar distorsiones en agregaciones:
   ```dax
   clean_score = COALESCE(customers[score], 0)
+
+### Bibliografía para saber más:
+* Kimball Group – The Data Warehouse Toolkit / ETL Subsystems (diagramas del mapeo de información nivel ingeniería)
+`https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/etl-architecture/`
+* dbt Labs – Analytics Engineering & Modular Data Transformations `https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview`
+* Microsoft Learn – Best practices when working with Power Query `https://learn.microsoft.com/en-us/power-query/best-practices`
+* Microsoft Learn – Query folding guidance in Power BI Desktop `https://learn.microsoft.com/en-us/power-bi/guidance/power-query-folding`
