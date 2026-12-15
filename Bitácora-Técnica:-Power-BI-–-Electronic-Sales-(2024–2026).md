@@ -31,7 +31,7 @@ Para mantener una arquitectura limpia, se separaron las transformaciones estruct
 * **Tratamiento de valores nulos en `score`:** Creación de columna calculada `clean_score` en la tabla `customers` para reemplazar valores vacíos (`BLANK` / `null`) por `0` y evitar distorsiones en agregaciones:
   ```dax
   clean_score = COALESCE(customers[score], 0)
-```
+  ```dax
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/92ccd3af-9fa1-4126-9a00-737852fe7fc1" />
 
