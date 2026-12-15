@@ -8,4 +8,4 @@
 * [[ADR (Architecture Decision Record)]]
 * [[Data contract (aplicaciones y usos)]]
 * [[Herramientas para visualización]]
-* [[Editing powerbi_electronic_sales_notes]]
+* [[Editing_powerbi_electronic_sales_notes]]
