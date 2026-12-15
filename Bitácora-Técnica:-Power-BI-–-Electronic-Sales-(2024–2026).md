@@ -5,7 +5,8 @@
 * **Propósito:** Documentar las decisiones de ingestión, modelado relacional, transformación (Power Query vs. DAX), diseño de reporte y resolución de problemas técnicos.
 
 ---
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/92ccd3af-9fa1-4126-9a00-737852fe7fc1" />
+<img width="1165" height="543" alt="Cleaning process" src="https://github.com/user-attachments/assets/15a202da-e270-4d96-bb54-29763dee1be0" />
+
 
 ## 1. Ingestión y Modelado de Datos (Model View)
 
@@ -30,6 +31,8 @@ Para mantener una arquitectura limpia, se separaron las transformaciones estruct
 * **Tratamiento de valores nulos en `score`:** Creación de columna calculada `clean_score` en la tabla `customers` para reemplazar valores vacíos (`BLANK` / `null`) por `0` y evitar distorsiones en agregaciones:
   ```dax
   clean_score = COALESCE(customers[score], 0)
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/92ccd3af-9fa1-4126-9a00-737852fe7fc1" />
 
 ### Bibliografía para saber más:
 * Kimball Group – The Data Warehouse Toolkit / ETL Subsystems (diagramas del mapeo de información nivel ingeniería)
