@@ -32,6 +32,7 @@ Para mantener una arquitectura limpia, se separaron las transformaciones estruct
   ```dax
   clean_score = COALESCE(customers[score], 0)
 ```
+
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/92ccd3af-9fa1-4126-9a00-737852fe7fc1" />
 
 ### Bibliografía para saber más:
