@@ -5,7 +5,7 @@
 * **Propósito:** Documentar las decisiones de ingestión, modelado relacional, transformación (Power Query vs. DAX), diseño de reporte y resolución de problemas técnicos.
 
 ---
-<img width="1165" height="543" alt="Cleaning process" src="https://github.com/user-attachments/assets/15a202da-e270-4d96-bb54-29763dee1be0" />
+<img width="900"alt="Cleaning process" src="https://github.com/user-attachments/assets/15a202da-e270-4d96-bb54-29763dee1be0" />
 
 
 ## 1. Ingestión y Modelado de Datos (Model View)
