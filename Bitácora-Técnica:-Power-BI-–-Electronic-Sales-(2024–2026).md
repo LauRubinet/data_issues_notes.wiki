@@ -1,4 +1,4 @@
-# Bitácora Técnica: Power BI – Electronic Sales (2024–2026)
+# powerbi_electronic_sales_bitacora (Wor in Progress)
 
 * **Archivo fuente:** `powerbi/electronic_sales_24_26.pbix`
 * **Referencia metodológica:** ETL / Data Preparation, query folding / filtrado temprano (para mejorar el rendimiento antes de modelar).
