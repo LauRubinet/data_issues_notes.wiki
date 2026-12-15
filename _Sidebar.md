@@ -8,4 +8,4 @@
 * [[ADR (Architecture Decision Record)]]
 * [[Data contract (aplicaciones y usos)]]
 * [[Herramientas para visualización]]
-* [[Bitácora Técnica: Power BI – Electronic Sales (2024–2026) (Work in progress)]]
+* [[Editing powerbi_electronic_sales_notes]]
